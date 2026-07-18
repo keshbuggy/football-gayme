@@ -1,4 +1,7 @@
 # generate the goal values
+import random
+
+
 
 
 # prompt user for shot
